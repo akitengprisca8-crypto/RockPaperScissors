@@ -56,4 +56,6 @@ function playRound(humanChoice, computerChoice) {
     }
 
     //Display the current score
+    console.log(`Human Score: ${humanScore}`);
+    console.log(`Computer Score: ${computerScore}`);
 }
