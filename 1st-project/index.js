@@ -59,3 +59,8 @@ function playRound(humanChoice, computerChoice) {
     console.log(`Human Score: ${humanScore}`);
     console.log(`Computer Score: ${computerScore}`);
 }
+
+playRound("rock", "scissors");
+playRound("paper", "rock");
+playRound("scissors", "rock");
+playRound("ROCK", "ROCK");
