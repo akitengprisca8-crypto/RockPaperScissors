@@ -1,29 +1,59 @@
 console.log("Hello Word")
 
- function getComputerChoice() {
-    let randomNumber=
-    Math.random();
+function getComputerChoice() {
+    let randomNumber =
+        Math.random();
 
-    if(randomNumber < 0.33) {
+    if (randomNumber < 0.33) {
         return "rock";
     }
-    else if (randomNumber<0.65) {
+    else if (randomNumber < 0.65) {
         return "paper";
     }
     else {
         return "scissors";
     }
-    
+
 }
 
 console.log(getComputerChoice());
 
 
 function getHumanChoice() {
-    let humanChoice=
-prompt("Please choose rock, paper or scissors");
+    let humanChoice =
+        prompt("Please choose rock, paper or scissors");
     return humanChoice;
 }
 
-console.log(getHumanChoice());  
- 
+console.log(getHumanChoice());
+
+let humanScore = 0;
+let computerScore = 0;
+
+function playRound(humanChoice, computerChoice) {
+    //--Make the Choices case-insesitive-->
+    humanChoice = humanChoice.toLowerCase(); computerChoice = computerChoice.toLowerCase();
+
+    //check for a tie
+    if (humanChoice === computerChoice) {
+        console.log("It's a tie!");
+    }
+
+    //check for a human wins
+    else if (
+        (humanChoice === "rock" && computerChoice === "scissors") ||
+        (humanChoice === "paper" && computerChoice === "rock") ||
+        (humanChoice === "scissors" && computerChoice === "paper")
+    ) {
+        console.log(`You win! ${humanChoice} beats ${computerChoice}`);
+        humanScore++;
+    }
+    // }
+    // Otherwise, the com
+    else {
+        console.log(`You lose! ${computerChoice} beats ${humanChoice}`);
+        computerScore++;
+    }
+
+    //Display the current score
+}
