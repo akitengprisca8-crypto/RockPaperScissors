@@ -62,5 +62,46 @@ function playRound(humanChoice, computerChoice) {
 
 playRound("rock", "scissors");
 playRound("paper", "rock");
-playRound("scissors", "rock");
-playRound("ROCK", "ROCK");
+playRound("scissors", "rock
+
+
+function playGame() {
+        let humanScore = 0;
+        let computerScore = 0; function playGame() {
+
+            let humanScore = 0;
+            let computerScore = 0;
+
+            function playRound(humanChoice, computerChoice) {
+
+                humanChoice = humanChoice.toLowerCase();
+                computerChoice = computerChoice.toLowerCase();
+
+                if (humanChoice === computerChoice) {
+                    console.log("It's a tie!");
+                }
+
+                else if (
+                    (humanChoice === "rock" && computerChoice === "scissors") ||
+                    (humanChoice === "paper" && computerChoice === "rock") ||
+                    (humanChoice === "scissors" && computerChoice === "paper")
+                ) {
+                    humanScore++;
+                    console.log(`You win! ${humanChoice} beats ${computerChoice}`);
+                }
+
+                else {
+                    computerScore++;
+                    console.log(`You lose! ${computerChoice} beats ${humanChoice}`);
+                }
+            }
+
+
+        }
+
+        playRound("rock", "scissors");
+        playRound("paper", "rock");
+        playRound("scissors", "rock");
+        playRound("rock", "paper");
+        playRound("paper", "scissors");
+
