@@ -27,13 +27,14 @@ function getHumanChoice() {
 
 console.log(getHumanChoice());
 
+
 let humanScore = 0;
 let computerScore = 0;
 
 function playRound(humanChoice, computerChoice) {
     //--Make the Choices case-insesitive-->
-    const humanChoice = humanChoice.toLowerCase();
-    const computerChoice = computerChoice.toLowerCase();
+    humanChoice = humanChoice.toLowerCase();
+    computerChoice = computerChoice.toLowerCase();
 
 
     function playGame() {
@@ -43,8 +44,8 @@ function playRound(humanChoice, computerChoice) {
 
         function playRound(humanChoice, computerChoice) {
 
-            const humanChoice = humanChoice.toLowerCase();
-            const computerChoice = computerChoice.toLowerCase();
+            humanChoice = humanChoice.toLowerCase();
+            computerChoice = computerChoice.toLowerCase();
 
             if (humanChoice === computerChoice) {
                 console.log("It's a tie!");
